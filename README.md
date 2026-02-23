@@ -51,7 +51,6 @@ Key questions answered:
 - Revenue distribution
 - Order trends & peak times
 
-File → `sql/zomato_queries.sql`
 
 ---
 
@@ -62,7 +61,6 @@ Interactive dashboard showing:
 - City-wise performance
 - Cuisine popularity
 
-Tableau file → `tableau/zomato_dashboard.twb`
 
 ---
 
@@ -71,11 +69,6 @@ Tableau file → `tableau/zomato_dashboard.twb`
 - Highlighted peak ordering hours
 - Found high-demand cuisine segments
 - Suggested optimisation opportunities for delivery operations
-
----
-
-## Project Preview
-![Dashboard](images/dashboard_preview.png)
 
 ---
 
